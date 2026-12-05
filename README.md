@@ -2,7 +2,7 @@
 
 # KATOUIV
 
-**66 个仓库，按 6 类整理**
+**72 个仓库，按 6 类整理**
 
 Fork 每日自动与上游同步 · 最近整理：2026-12-03
 
@@ -10,7 +10,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-03
 
 ---
 
-## 🎮 PS5 工具链 · 10
+## 🎮 PS5 工具链 · 16
 
 | 仓库 | 说明 |
 |---|---|
@@ -24,6 +24,12 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-03
 | [ps5-dump-forge](https://github.com/KATOUIV/ps5-dump-forge) | PS5 游戏 dump 工具包 |
 | [kstuff-lite](https://github.com/KATOUIV/kstuff-lite) | kstuff 精简版 |
 | [dbi](https://github.com/KATOUIV/dbi) | PS4/PS5 文件管理与安装工具 |
+| [ps5-payload-manager](https://github.com/KATOUIV/ps5-payload-manager) | PS5 payload 管理面板：导入、自动加载、Web 仪表盘 |
+| [ps5-web-file-manager](https://github.com/KATOUIV/ps5-web-file-manager) | PS5 网页版文件管理器 |
+| [ftpsrv](https://github.com/KATOUIV/ftpsrv) | PS4/PS5 破解机 FTP 服务器 payload |
+| [garlic-savemgr](https://github.com/KATOUIV/garlic-savemgr) | PS5 本地存档管理器 |
+| [kylin-core-release](https://github.com/KATOUIV/kylin-core-release) | Kylin Core：PS5 作弊加载器与实时游戏修改器 |
+| [PSVIETHOA-FPKG-Builder](https://github.com/KATOUIV/PSVIETHOA-FPKG-Builder) | PS5 FPKG 构建 / PS4 PKG 打包 / FTP / 存档签名 一体化工具 |
 
 ## 🍸 酒馆生态 · 25
 
