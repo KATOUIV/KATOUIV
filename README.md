@@ -2,15 +2,15 @@
 
 # KATOUIV
 
-**72 个仓库，按 6 类整理**
+**74 个仓库，按 6 类整理**
 
-Fork 每日自动与上游同步 · 最近整理：2026-12-03
+Fork 每日自动与上游同步 · 最近整理：2026-12-06
 
 </div>
 
 ---
 
-## 🎮 PS5 工具链 · 16
+## 🎮 PS5 工具链 · 18
 
 | 仓库 | 说明 |
 |---|---|
@@ -30,6 +30,8 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-03
 | [garlic-savemgr](https://github.com/KATOUIV/garlic-savemgr) | PS5 本地存档管理器 |
 | [kylin-core-release](https://github.com/KATOUIV/kylin-core-release) | Kylin Core：PS5 作弊加载器与实时游戏修改器 |
 | [PSVIETHOA-FPKG-Builder](https://github.com/KATOUIV/PSVIETHOA-FPKG-Builder) | PS5 FPKG 构建 / PS4 PKG 打包 / FTP / 存档签名 一体化工具 |
+| [kstuff-ng](https://github.com/KATOUIV/kstuff-ng) | PS5 越狱内核 payload：内核读写与 fpkg 挂载支持 |
+| [Eglantine-PS5-](https://github.com/KATOUIV/Eglantine-PS5-) | 在越狱 PS5 上运行 Switch 1/2 游戏的 Eglantine 模拟器前端 |
 
 ## 🍸 酒馆生态 · 25
 
