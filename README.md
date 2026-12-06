@@ -2,15 +2,15 @@
 
 # KATOUIV
 
-**74 个仓库，按 6 类整理**
+**78 个仓库，按 6 类整理**
 
-Fork 每日自动与上游同步 · 最近整理：2026-12-06
+Fork 每日自动与上游同步 · 最近整理：2026-12-07
 
 </div>
 
 ---
 
-## 🎮 PS5 工具链 · 18
+## 🎮 PS5 工具链 · 22
 
 | 仓库 | 说明 |
 |---|---|
@@ -32,6 +32,10 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-06
 | [PSVIETHOA-FPKG-Builder](https://github.com/KATOUIV/PSVIETHOA-FPKG-Builder) | PS5 FPKG 构建 / PS4 PKG 打包 / FTP / 存档签名 一体化工具 |
 | [kstuff-ng](https://github.com/KATOUIV/kstuff-ng) | PS5 越狱内核 payload：内核读写与 fpkg 挂载支持 |
 | [Eglantine-PS5-](https://github.com/KATOUIV/Eglantine-PS5-) | 在越狱 PS5 上运行 Switch 1/2 游戏的 Eglantine 模拟器前端 |
+| [ps5dbg-scanner](https://github.com/KATOUIV/ps5dbg-scanner) | PS5 版 Cheat Engine：跨平台内存扫描 / 改值 GUI（ps5debug-NG 744） |
+| [MemDBG](https://github.com/KATOUIV/MemDBG) | PS4/PS5 内存调试套件：扫描、watchpoint、反汇编与 trainer |
+| [PS5-MemoryPeeker](https://github.com/KATOUIV/PS5-MemoryPeeker) | Windows 内存扫描 / 改值工具，可导出 SHN / MC4 金手指表 |
+| [ps5-cheat-toolchain](https://github.com/KATOUIV/ps5-cheat-toolchain) | PS5 金手指工具链索引：版本、哈希与使用流程 |
 
 ## 🍸 酒馆生态 · 25
 
