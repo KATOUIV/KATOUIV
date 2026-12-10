@@ -2,15 +2,15 @@
 
 # KATOUIV
 
-**79 个仓库，按 6 类整理**
+**80 个仓库，按 6 类整理**
 
-Fork 每日自动与上游同步 · 最近整理：2026-12-09
+Fork 每日自动与上游同步 · 最近整理：2026-12-11
 
 </div>
 
 ---
 
-## 🎮 PS5 工具链 · 23
+## 🎮 PS5 工具链 · 24
 
 | 仓库 | 说明 |
 |---|---|
@@ -37,6 +37,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-09
 | [PS5-MemoryPeeker](https://github.com/KATOUIV/PS5-MemoryPeeker) | Windows 内存扫描 / 改值工具，可导出 SHN / MC4 金手指表 |
 | [ps5-cheat-toolchain](https://github.com/KATOUIV/ps5-cheat-toolchain) | PS5 金手指工具链索引：版本、哈希与使用流程 |
 | [HEN-Cheats-Collection](https://github.com/KATOUIV/HEN-Cheats-Collection) | PS4 / PS5 金手指合集，带交互式金手指索引 |
+| [PS5-Cleanup](https://github.com/KATOUIV/PS5-Cleanup) | 越狱 PS5 一键清理：免重装 / 免重置，恢复到接近新机状态 |
 
 ## 🍸 酒馆生态 · 25
 
