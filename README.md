@@ -2,15 +2,15 @@
 
 # KATOUIV
 
-**80 个仓库，按 6 类整理**
+**82 个仓库，按 6 类整理**
 
-Fork 每日自动与上游同步 · 最近整理：2026-12-11
+Fork 每日自动与上游同步 · 最近整理：2026-12-15
 
 </div>
 
 ---
 
-## 🎮 PS5 工具链 · 24
+## 🎮 PS5 工具链 · 26
 
 | 仓库 | 说明 |
 |---|---|
@@ -38,6 +38,8 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-11
 | [ps5-cheat-toolchain](https://github.com/KATOUIV/ps5-cheat-toolchain) | PS5 金手指工具链索引：版本、哈希与使用流程 |
 | [HEN-Cheats-Collection](https://github.com/KATOUIV/HEN-Cheats-Collection) | PS4 / PS5 金手指合集，带交互式金手指索引 |
 | [PS5-Cleanup](https://github.com/KATOUIV/PS5-Cleanup) | 越狱 PS5 一键清理：免重装 / 免重置，恢复到接近新机状态 |
+| [PS5GBAX](https://github.com/KATOUIV/PS5GBAX) | 越狱 PS5 上的原生 GBA 模拟器 |
+| [PS5_RetroArch](https://github.com/KATOUIV/PS5_RetroArch) | PS5 版 RetroArch：支持 35 个核心 / 44 种主机 |
 
 ## 🍸 酒馆生态 · 25
 
