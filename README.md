@@ -2,15 +2,15 @@
 
 # KATOUIV
 
-**82 个仓库，按 6 类整理**
+**83 个仓库，按 6 类整理**
 
-Fork 每日自动与上游同步 · 最近整理：2026-12-15
+Fork 每日自动与上游同步 · 最近整理：2026-12-16
 
 </div>
 
 ---
 
-## 🎮 PS5 工具链 · 26
+## 🎮 PS5 工具链 · 27
 
 | 仓库 | 说明 |
 |---|---|
@@ -40,6 +40,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-15
 | [PS5-Cleanup](https://github.com/KATOUIV/PS5-Cleanup) | 越狱 PS5 一键清理：免重装 / 免重置，恢复到接近新机状态 |
 | [PS5GBAX](https://github.com/KATOUIV/PS5GBAX) | 越狱 PS5 上的原生 GBA 模拟器 |
 | [PS5_RetroArch](https://github.com/KATOUIV/PS5_RetroArch) | PS5 版 RetroArch：支持 35 个核心 / 44 种主机 |
+| 🔒 `leonida-v07-reverse-engineering` | LeonidaMenu v0.7 逆向与攻防教学（私有） |
 
 ## 🍸 酒馆生态 · 25
 
