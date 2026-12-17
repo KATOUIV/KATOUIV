@@ -2,9 +2,9 @@
 
 # KATOUIV
 
-**121 个仓库，按 6 类整理**
+**122 个仓库，按 6 类整理**
 
-Fork 每日自动与上游同步 · 最近整理：2026-12-17
+Fork 每日自动与上游同步 · 最近整理：2026-12-18
 
 分类内按 **作者** 升序，同作者按 **最近更新** 降序 · 作者为上游作者，最近更新为上游推送时间
 
@@ -25,8 +25,8 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [ps5-cn-home](https://github.com/KATOUIV/ps5-cn-home) | 日版锁区 PS5 一键切换简体/繁体中文系统语言 | [diyforfun](https://github.com/diyforfun) | 2026-12-03 |
 | [ShadowMountPlus](https://github.com/KATOUIV/ShadowMountPlus) | 游戏备份自动挂载 | [drakmor](https://github.com/drakmor) | 2026-12-01 |
 | [nanoDNS](https://github.com/KATOUIV/nanoDNS) | PS4/PS5 本地 DNS 代理：屏蔽索尼更新域名并放行部分网络 | [drakmor](https://github.com/drakmor) | 2026-10-12 |
+| [garlic-savemgr](https://github.com/KATOUIV/garlic-savemgr) | PS5 本地存档管理器 | [earthonion](https://github.com/earthonion) | 2026-12-17 |
 | [garlic-worker](https://github.com/KATOUIV/garlic-worker) | garlicsaves 存档处理服务插件：解密 / 加密 / 恢复 / 改签 PS4/PS5 存档 | [earthonion](https://github.com/earthonion) | 2026-12-09 |
-| [garlic-savemgr](https://github.com/KATOUIV/garlic-savemgr) | PS5 本地存档管理器 | [earthonion](https://github.com/earthonion) | 2026-12-04 |
 | [np-fake-signin](https://github.com/KATOUIV/np-fake-signin) | PS5 离线假 PSN 登录插件：本地伪造登录状态，启用 USB 存档 | [earthonion](https://github.com/earthonion) | 2026-10-30 |
 | [kstuff-ng](https://github.com/KATOUIV/kstuff-ng) | PS5 越狱内核 payload：内核读写与 fpkg 挂载支持 | [EchoStretch](https://github.com/EchoStretch) | 2026-12-17 |
 | [kstuff-lite](https://github.com/KATOUIV/kstuff-lite) | kstuff 精简版 | [EchoStretch](https://github.com/EchoStretch) | 2026-10-20 |
@@ -43,8 +43,8 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [ps5-payload-manager](https://github.com/KATOUIV/ps5-payload-manager) | PS5 payload 管理面板：导入、自动加载、Web 仪表盘 | [itsPLK](https://github.com/itsPLK) | 2026-12-05 |
 | [PS5-Lapy-JB-Daemon](https://github.com/KATOUIV/PS5-Lapy-JB-Daemon) | 无需 etaHEN 的独立 JB 代理：为 PS5 Xplorer 提供按需越狱 API | [itsPLK](https://github.com/itsPLK) | 2026-06-01 |
 | [PS5Console](https://github.com/KATOUIV/PS5Console) | PS5 本地控制中心 Web UI：挂载 / 存档 / 手柄 / FTP / 风扇 / 插件管理 | [JunLeB](https://github.com/JunLeB) | 2026-08-31 |
-| 🔒 `ps5-cheat-toolchain` | PS5 金手指工具链索引：版本、哈希与使用流程 | KATOUIV | 2026-12-16 |
-| 🔒 `v07-reverse-engineering` | v0.7 逆向与攻防教学（私有） | KATOUIV | 2026-12-16 |
+| 🔒 `ps5-cheat-toolchain` | PS5 金手指工具链索引：版本、哈希与使用流程 | KATOUIV | 2026-12-17 |
+| 🔒 `leonida-v07-reverse-engineering` | LeonidaMenu v0.7 逆向与攻防教学（私有） | KATOUIV | 2026-12-16 |
 | [ProsperoPlayer](https://github.com/KATOUIV/ProsperoPlayer) | PS5 自制媒体播放器：USB 影音、字幕与续播 | [KINGDKAK](https://github.com/KINGDKAK) | 2026-08-08 |
 | [LPZ-Framegen](https://github.com/KATOUIV/LPZ-Framegen) | GTA VI 帧生成：30 → 60 FPS（越狱 PS5） | [Lilpez](https://github.com/Lilpez) | 2026-12-16 |
 | [ps5-account-tools](https://github.com/KATOUIV/ps5-account-tools) | PS5 本地账户管理 Web 工具：离线激活、伪造 PSN 登录、改头像 | [MangoScango](https://github.com/MangoScango) | 2026-09-19 |
@@ -91,7 +91,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [ST-BaiBai-Tools](https://github.com/KATOUIV/ST-BaiBai-Tools) | 对酒馆的部分功能优化 | [baibai-git](https://github.com/baibai-git) | 2026-12-04 |
 | [ST-BaiBai-Inkwell](https://github.com/KATOUIV/ST-BaiBai-Inkwell) | 柏宝墨 | [baibai-git](https://github.com/baibai-git) | 2026-11-13 |
 | [ST-BaiBaoGe](https://github.com/KATOUIV/ST-BaiBaoGe) | 柏宝阁 | [baibai-git](https://github.com/baibai-git) | 2026-08-21 |
-| [TauriTavern](https://github.com/KATOUIV/TauriTavern) | 用 Tauri/Rust 重写的 SillyTavern | [Darkatse](https://github.com/Darkatse) | 2026-12-15 |
+| [TauriTavern](https://github.com/KATOUIV/TauriTavern) | 用 Tauri/Rust 重写的 SillyTavern | [Darkatse](https://github.com/Darkatse) | 2026-12-17 |
 | [QHZ](https://github.com/KATOUIV/QHZ) | 自写资料（MVU / 美化 / 脚本） | KATOUIV | 2026-07-23 |
 | [ST-writer](https://github.com/KATOUIV/ST-writer) | 角色卡写作 skills | KATOUIV | 2026-07-23 |
 | [zhangmen](https://github.com/KATOUIV/zhangmen) | 修仙宗门决策游戏（基于酒馆前端） | KATOUIV | 2026-06-30 |
@@ -118,7 +118,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [gcli2api](https://github.com/KATOUIV/gcli2api) | GeminiCLI / Antigravity 转 API | [1262615343](https://github.com/1262615343) | 2025-08-14 |
 | [nuwa-skill](https://github.com/KATOUIV/nuwa-skill) | 蒸馏思维方式 skill | [alchaincyf](https://github.com/alchaincyf) | 2026-12-10 |
 | [cherry-studio](https://github.com/KATOUIV/cherry-studio) | AI 生产力工作台 | [CherryHQ](https://github.com/CherryHQ) | 2026-12-17 |
-| [deepseek-harness](https://github.com/KATOUIV/deepseek-harness) | DeepSeek Harness：一切皆插件 | [deepseek-ai](https://github.com/deepseek-ai) | 2026-12-16 |
+| [deepseek-harness](https://github.com/KATOUIV/deepseek-harness) | DeepSeek Harness：一切皆插件 | [deepseek-ai](https://github.com/deepseek-ai) | 2026-12-17 |
 | [cc-switch](https://github.com/KATOUIV/cc-switch) | Claude Code / Codex 等多合一助手 | [farion1231](https://github.com/farion1231) | 2026-12-17 |
 | [vscode-cc-switch](https://github.com/KATOUIV/vscode-cc-switch) | VS Code + cc-switch 教程 | [Golden-Promise](https://github.com/Golden-Promise) | 2026-03-19 |
 | [claude-desktop-zh-cn](https://github.com/KATOUIV/claude-desktop-zh-cn) | Claude Desktop 中文化补丁 | [javaht](https://github.com/javaht) | 2026-12-16 |
@@ -130,7 +130,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [openclaw](https://github.com/KATOUIV/openclaw) | 个人 AI 助理 | [openclaw](https://github.com/openclaw) | 2026-12-17 |
 | [pixel-agents](https://github.com/KATOUIV/pixel-agents) | 像素小人工作流 | [pixel-agents-hq](https://github.com/pixel-agents-hq) | 2026-12-14 |
 | [CLIProxyAPI](https://github.com/KATOUIV/CLIProxyAPI) | 把多家 CLI 包装成 OpenAI/Gemini/Claude API | [router-for-me](https://github.com/router-for-me) | 2026-12-17 |
-| [claudecodeui](https://github.com/KATOUIV/claudecodeui) | Claude Code 移动 / Web 端 | [siteboon](https://github.com/siteboon) | 2026-12-16 |
+| [claudecodeui](https://github.com/KATOUIV/claudecodeui) | Claude Code 移动 / Web 端 | [siteboon](https://github.com/siteboon) | 2026-12-17 |
 | [claude-code-webui](https://github.com/KATOUIV/claude-code-webui) | Claude CLI 的 Web 界面 | [sugyan](https://github.com/sugyan) | 2026-05-29 |
 | [dsh-mobile-plugin](https://github.com/KATOUIV/dsh-mobile-plugin) | AI-HUB 移动端插件：手机远程操控 DeepSeek Harness（会话 / 消息 / 审批 / 文件） | [WNLUO](https://github.com/WNLUO) | 2026-12-17 |
 
@@ -139,19 +139,20 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | 仓库 | 说明 | 作者 | 最近更新 |
 |---|---|---|---|
 | [jsdelivr](https://github.com/KATOUIV/jsdelivr) | 开源 CDN | [jsdelivr](https://github.com/jsdelivr) | 2026-12-16 |
-| [3x-ui](https://github.com/KATOUIV/3x-ui) | Xray 多协议面板 | [MHSanaei](https://github.com/MHSanaei) | 2026-12-16 |
+| [3x-ui](https://github.com/KATOUIV/3x-ui) | Xray 多协议面板 | [MHSanaei](https://github.com/MHSanaei) | 2026-12-17 |
 | [ProxySU](https://github.com/KATOUIV/ProxySU) | 代理一键部署脚本 | [proxysu](https://github.com/proxysu) | 2026-08-12 |
 | [Xray-core](https://github.com/KATOUIV/Xray-core) | Xray 核心 | [XTLS](https://github.com/XTLS) | 2026-12-16 |
 | [Xray-docs-next](https://github.com/KATOUIV/Xray-docs-next) | Xray 文档 | [XTLS](https://github.com/XTLS) | 2026-12-15 |
 | [NetQuality](https://github.com/KATOUIV/NetQuality) | 网络质量检测 | [xykt](https://github.com/xykt) | 2026-12-12 |
 
-## 🎲 游戏与娱乐 · 5
+## 🎲 游戏与娱乐 · 6
 
 | 仓库 | 说明 | 作者 | 最近更新 |
 |---|---|---|---|
 | [Game-Cheats-Manager](https://github.com/KATOUIV/Game-Cheats-Manager) | 单机游戏修改器下载与管理 | [dyang886](https://github.com/dyang886) | 2026-12-15 |
 | [stock](https://github.com/KATOUIV/stock) | 股票数据、指标与选股 | [myhhub](https://github.com/myhhub) | 2026-04-02 |
 | [WickedWhims](https://github.com/KATOUIV/WickedWhims) | 模拟人生 4 模组 | [TURBODRIVER](https://github.com/TURBODRIVER) | 2026-03-25 |
+| [wiliwili](https://github.com/KATOUIV/wiliwili) | 第三方 B 站客户端：支持 PC、PSVita、PS4、Xbox 与 Switch | [xfangfang](https://github.com/xfangfang) | 2026-10-31 |
 | [PixivBatchDownloader](https://github.com/KATOUIV/PixivBatchDownloader) | Pixiv 批量下载扩展 | [xuejianxianzun](https://github.com/xuejianxianzun) | 2026-11-23 |
 | [predict_Lottery_ticket](https://github.com/KATOUIV/predict_Lottery_ticket) | 双色球 / 大乐透预测 | [zepen](https://github.com/zepen) | 2026-12-11 |
 
