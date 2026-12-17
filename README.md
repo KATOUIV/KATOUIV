@@ -44,7 +44,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [PS5-Lapy-JB-Daemon](https://github.com/KATOUIV/PS5-Lapy-JB-Daemon) | 无需 etaHEN 的独立 JB 代理：为 PS5 Xplorer 提供按需越狱 API | [itsPLK](https://github.com/itsPLK) | 2026-06-01 |
 | [PS5Console](https://github.com/KATOUIV/PS5Console) | PS5 本地控制中心 Web UI：挂载 / 存档 / 手柄 / FTP / 风扇 / 插件管理 | [JunLeB](https://github.com/JunLeB) | 2026-08-31 |
 | 🔒 `ps5-cheat-toolchain` | PS5 金手指工具链索引：版本、哈希与使用流程 | KATOUIV | 2026-12-16 |
-| 🔒 `leonida-v07-reverse-engineering` | LeonidaMenu v0.7 逆向与攻防教学（私有） | KATOUIV | 2026-12-16 |
+| 🔒 `v07-reverse-engineering` | v0.7 逆向与攻防教学（私有） | KATOUIV | 2026-12-16 |
 | [ProsperoPlayer](https://github.com/KATOUIV/ProsperoPlayer) | PS5 自制媒体播放器：USB 影音、字幕与续播 | [KINGDKAK](https://github.com/KINGDKAK) | 2026-08-08 |
 | [LPZ-Framegen](https://github.com/KATOUIV/LPZ-Framegen) | GTA VI 帧生成：30 → 60 FPS（越狱 PS5） | [Lilpez](https://github.com/Lilpez) | 2026-12-16 |
 | [ps5-account-tools](https://github.com/KATOUIV/ps5-account-tools) | PS5 本地账户管理 Web 工具：离线激活、伪造 PSN 登录、改头像 | [MangoScango](https://github.com/MangoScango) | 2026-09-19 |
