@@ -2,7 +2,7 @@
 
 # KATOUIV
 
-**115 个仓库，按 6 类整理**
+**121 个仓库，按 6 类整理**
 
 Fork 每日自动与上游同步 · 最近整理：2026-12-17
 
@@ -12,10 +12,12 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 
 ---
 
-## 🎮 PS5 工具链 · 58
+## 🎮 PS5 工具链 · 64
 
 | 仓库 | 说明 | 作者 | 最近更新 |
 |---|---|---|---|
+| [elf-arsenal](https://github.com/KATOUIV/elf-arsenal) | Elf Arsenal：PS5 多功能 ELF 合集（金手指 / FTP / 奖杯 / 挂载 / Linux；社区镜像） | [aloksaurabh](https://github.com/aloksaurabh) | 2026-06-18 |
+| [sonicloader](https://github.com/KATOUIV/sonicloader) | Sonic Loader：局域网网页端 PS5 综合管理器（加载 / 金手指 / 传文件；社区镜像） | [aloksaurabh](https://github.com/aloksaurabh) | 2026-05-12 |
 | [onionHEN](https://github.com/KATOUIV/onionHEN) | HEN enabler | [aydencharles](https://github.com/aydencharles) | 2026-12-17 |
 | [BackPork](https://github.com/KATOUIV/BackPork) | PS5 游戏降级插件：注入 fakelib 绕过系统版本检测（已并入 ShadowMountPlus） | [BestPig](https://github.com/BestPig) | 2026-01-22 |
 | [unrar-ps5](https://github.com/KATOUIV/unrar-ps5) | PS5 端 RAR / 7z 解压插件 | [bizkut](https://github.com/bizkut) | 2026-06-18 |
@@ -23,7 +25,9 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [ps5-cn-home](https://github.com/KATOUIV/ps5-cn-home) | 日版锁区 PS5 一键切换简体/繁体中文系统语言 | [diyforfun](https://github.com/diyforfun) | 2026-12-03 |
 | [ShadowMountPlus](https://github.com/KATOUIV/ShadowMountPlus) | 游戏备份自动挂载 | [drakmor](https://github.com/drakmor) | 2026-12-01 |
 | [nanoDNS](https://github.com/KATOUIV/nanoDNS) | PS4/PS5 本地 DNS 代理：屏蔽索尼更新域名并放行部分网络 | [drakmor](https://github.com/drakmor) | 2026-10-12 |
+| [garlic-worker](https://github.com/KATOUIV/garlic-worker) | garlicsaves 存档处理服务插件：解密 / 加密 / 恢复 / 改签 PS4/PS5 存档 | [earthonion](https://github.com/earthonion) | 2026-12-09 |
 | [garlic-savemgr](https://github.com/KATOUIV/garlic-savemgr) | PS5 本地存档管理器 | [earthonion](https://github.com/earthonion) | 2026-12-04 |
+| [np-fake-signin](https://github.com/KATOUIV/np-fake-signin) | PS5 离线假 PSN 登录插件：本地伪造登录状态，启用 USB 存档 | [earthonion](https://github.com/earthonion) | 2026-10-30 |
 | [kstuff-ng](https://github.com/KATOUIV/kstuff-ng) | PS5 越狱内核 payload：内核读写与 fpkg 挂载支持 | [EchoStretch](https://github.com/EchoStretch) | 2026-12-17 |
 | [kstuff-lite](https://github.com/KATOUIV/kstuff-lite) | kstuff 精简版 | [EchoStretch](https://github.com/EchoStretch) | 2026-10-20 |
 | [ps5-app-dumper](https://github.com/KATOUIV/ps5-app-dumper) | PS5 光盘游戏文件 dump 到 USB | [EchoStretch](https://github.com/EchoStretch) | 2026-10-03 |
@@ -47,6 +51,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [ps5-direct-package-installer](https://github.com/KATOUIV/ps5-direct-package-installer) | singleDPI：轻量独立 DPI 远程 PKG 安装（9090/12800 端口） | [MaxMilu](https://github.com/MaxMilu) | 2026-10-05 |
 | [PS5_RetroArch](https://github.com/KATOUIV/PS5_RetroArch) | PS5 版 RetroArch：支持 35 个核心 / 44 种主机 | [mihawk-99](https://github.com/mihawk-99) | 2026-11-22 |
 | [kylin-core-release](https://github.com/KATOUIV/kylin-core-release) | Kylin Core：PS5 作弊加载器与实时游戏修改器 | [Nesdorado](https://github.com/Nesdorado) | 2026-06-15 |
+| [PS5-Custom-Tool-Manager-](https://github.com/KATOUIV/PS5-Custom-Tool-Manager-) | PS5 自定义工具管理器：网页端修改游戏图标 / 背景 / 名称 / 字体 | [NikoBellikJR31](https://github.com/NikoBellikJR31) | 2026-06-05 |
 | [CheatRunner](https://github.com/KATOUIV/CheatRunner) | PS5 网页金手指与补丁启动器 | [notmaj0r](https://github.com/notmaj0r) | 2026-11-03 |
 | [ps5-web-file-manager](https://github.com/KATOUIV/ps5-web-file-manager) | PS5 网页版文件管理器 | [owendswang](https://github.com/owendswang) | 2026-12-16 |
 | [ps5-syslang](https://github.com/KATOUIV/ps5-syslang) | PS5 ShellUI 系统语言切换插件（如日版改中文） | [owendswang](https://github.com/owendswang) | 2026-12-10 |
@@ -68,6 +73,7 @@ Fork 每日自动与上游同步 · 最近整理：2026-12-17
 | [dbi](https://github.com/KATOUIV/dbi) | PS4/PS5 文件管理与安装工具 | [rashevskyv](https://github.com/rashevskyv) | 2026-11-06 |
 | [zftpd](https://github.com/KATOUIV/zftpd) | 高速 FTP 服务：千兆传输，PS4/PS5 均可用（2120 端口） | [seregonwar](https://github.com/seregonwar) | 2026-11-27 |
 | [MemDBG](https://github.com/KATOUIV/MemDBG) | PS4/PS5 内存调试套件：扫描、watchpoint、反汇编与 trainer | [seregonwar](https://github.com/seregonwar) | 2026-11-13 |
+| [Ghostpad](https://github.com/KATOUIV/Ghostpad) | PS5 虚拟 DualSense 手柄：键盘 / 鼠标 / 手柄输入重定向 | [srbraboo](https://github.com/srbraboo) | 2026-05-31 |
 | [Ghostcontrol-PS5-USB-Controller-Patcher](https://github.com/KATOUIV/Ghostcontrol-PS5-USB-Controller-Patcher) | 让第三方 USB 手柄（Xbox/Switch Pro 等）在 PS5 上模拟 DualSense | [StonedModder](https://github.com/StonedModder) | 2026-11-26 |
 | [HEN-Cheats-Collection](https://github.com/KATOUIV/HEN-Cheats-Collection) | PS4 / PS5 金手指合集，带交互式金手指索引 | [TeeKay87](https://github.com/TeeKay87) | 2026-12-17 |
 | [PSVIETHOA-FPKG-Builder](https://github.com/KATOUIV/PSVIETHOA-FPKG-Builder) | PS5 FPKG 构建 / PS4 PKG 打包 / FTP / 存档签名 一体化工具 | [thanhsondev](https://github.com/thanhsondev) | 2026-11-29 |
